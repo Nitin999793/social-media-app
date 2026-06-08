@@ -1,0 +1,29 @@
+import { gql } from "@apollo/client";
+
+export const POST_CREATED_SUBSCRIPTION = gql`
+
+subscription PostCreated{
+
+postCreated{
+
+id
+
+text
+
+createdAt
+
+author{
+
+id
+
+name
+
+avatar
+
+}
+
+}
+
+}
+
+`;
